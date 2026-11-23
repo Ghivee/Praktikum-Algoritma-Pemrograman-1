@@ -1,4 +1,13 @@
-﻿# Praktikum Algoritma Pemrograman
+# Algorithms and Programming Coursework
 
-Kumpulan berkas praktikum mata kuliah Algoritma Pemrograman untuk akun GitHub [Ghivee](https://github.com/Ghivee).
+Lab exercises, assignments and midterm files for the Algorithms and Programming course, organized by week.
 
+[Bahasa Indonesia](README.id.md)
+
+## Structure
+
+```
+Week 01 .. Week 13     weekly lab files
+Week 07 (UTS)          midterm exam files
+Tugas                  course assignments
+```
